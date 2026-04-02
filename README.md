@@ -1,7 +1,7 @@
 # Consumindo a BrasilAPI com Vue.js + Axios (Options API)
 Registro das Semanas 6 e 7 de Programação Front-end
 
-Baseado no registro da semana 6 de mobile: https://karabinomon.github.io/mobile-s6-registro-passo-a-passo/
+Baseado no registro da semana 6 de mobile: [https://karabinomon.github.io/mobile-s6-registro-passo-a-passo/](https://karabinomon.github.io/mobile-s6-registro-passo-a-passo/)
 
 Guia passo a passo para replicar em uma aplicação web Vue.js o comportamento do app Android que busca informações de bancos pela [BrasilAPI](https://brasilapi.com.br).
 
